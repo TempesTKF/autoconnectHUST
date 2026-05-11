@@ -1,0 +1,38 @@
+{
+  "LoginUrl": "http://172.18.18.60:8080/eportal/InterFace.do?method=login",
+  "PortalIndexUrl": "http://172.18.18.60:8080/eportal/index.jsp",
+  "PageInfoUrl": "http://172.18.18.60:8080/eportal/InterFace.do?method=pageInfo",
+  "Method": "POST",
+  "FormType": "FormUrlEncoded",
+  "FormFields": {
+    "userId": "${username}",
+    "password": "${password}",
+    "service": "",
+    "queryString": "",
+    "operatorPwd": "",
+    "operatorUserId": "",
+    "validcode": "",
+    "passwordEncrypt": "${passwordEncrypt}"
+  },
+  "Headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  },
+  "SuccessRegex": "\\\"result\\\"\\s*:\\s*\\\"(success|ok|1)\\\"",
+  "SuccessStatusCodes": [],
+  "ProbeUrls": [
+    "http://connectivitycheck.gstatic.com/generate_204",
+    "http://www.msftconnecttest.com/connecttest.txt"
+  ],
+  "ProbeExpectedStatus": 204,
+  "ProbeExpectedContentRegex": "Microsoft Connect Test",
+  "AutoFetchQueryString": true,
+  "AutoEncryptPassword": true,
+  "ForcePasswordEncrypt": true,
+  "PortalDetectUrls": [
+    "http://connectivitycheck.gstatic.com/generate_204"
+  ],
+  "MaxRetries": 12,
+  "RetryIntervalSeconds": 10,
+  "CredentialPath": "%APPDATA%\\\\AutoConnectHUST\\\\credential.xml",
+  "LogPath": "%APPDATA%\\\\AutoConnectHUST\\\\autologin.log"
+}
