@@ -1,0 +1,11 @@
+config.json
+credential.xml
+*.log
+*.tmp
+*.bak
+*.user
+
+# PowerShell / IDE cache
+*.ps1xml
+*.clixml
+.vscode/
